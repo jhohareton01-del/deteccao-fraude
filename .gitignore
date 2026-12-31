@@ -1,0 +1,11 @@
+# Dataset: é lido pelo link e passa do limite de 100 MB do GitHub.
+*.csv
+
+# Arquivos automáticos do Jupyter e do Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Ambiente virtual e configurações locais
+.venv/
+.vscode/
+.env
